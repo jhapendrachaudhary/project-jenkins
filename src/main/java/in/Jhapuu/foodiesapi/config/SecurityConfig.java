@@ -61,15 +61,10 @@ public class SecurityConfig {
     private UrlBasedCorsConfigurationSource corsConfigurationSource() {
         CorsConfiguration config = new CorsConfiguration();
         config.setAllowedOrigins(List.of(
-                "https://foodies-admin-beta.vercel.app",
-                "https://foodies-admin-ijr2q3cym-unknownmen777s-projects.vercel.app",
-                "https://foodies-admin-git-master-unknownmen777s-projects.vercel.app",
+                "http://localhost:5173",
+                "http://localhost:5174",
                 "https://online-foods-delivary.vercel.app",
-                "https://online-foods-delivary-git-master-unknownmen777s-projects.vercel.app",
-                "https://online-foods-delivary-omyrw8tn0-unknownmen777s-projects.vercel.app",
-                "https://foodies-app-livid.vercel.app",
-                "https://foodies-app-unknownmen777s-projects.vercel.app",
-                "https://foodies-app-git-master-unknownmen777s-projects.vercel.app"
+                "https://wonderful-encouragement-production.up.railway.app"
 
         ));
         config.setAllowedMethods(List.of("GET", "POST", "PUT", "DELETE", "OPTIONS", "PATCH"));
